@@ -63,7 +63,7 @@ In dit vak heb ik geleerd om een prototype met een echt persoon 3x te testen. In
 <br/><br/>
 
 ### Meesterproef
-In de meesterproef heb ik alles wat ik geleerd heb tijdens de minor gebruikt.
+In de meesterproef heb ik alles wat ik geleerd heb tijdens de minor gebruikt. Ook vond ik het heel leuk dat we een kindvriendelijke app hebben gemaakt voor een echte opdrachtgever, namelijk voor de Oba.
 
 <hr/>
 <br/><br/>
