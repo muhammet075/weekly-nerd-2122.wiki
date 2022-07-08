@@ -3,6 +3,14 @@
 In de post [Wat is een goede frontend developer](https://css-tricks.com/what-makes-a-good-front-end-developer/) op CSS tricks staat een lijst interessante mensen die beschrijven wat een frontende developer is. Welke skills denk jij dat een goede frontender moet hebben en wat voor frontender ben jij eigenlijk? Lees ook de [The great divide](https://css-tricks.com/the-great-divide/) van Chris Coyer om deze vraag te beantwoorden.
 
 ## Antwoord:
+Als een frontender aan de onderstaande punten voldoet, is het naar mijn mening een goed frontender.
+* Goede brede kennis van HTML, CSS en JS.
+* Leer en nieuwsgierig, want je moet blijven bijscholen omdat er steeds nieuwe technieken beschikbaar komen.
+* Punten tussen gebruikservaringen en bedrijfsdoelen verbinden.
+* Goed kunnen communiceren met klanten, bedrijven en andere frontend/backend developers (bijvoorbeeld in een team).
+* Ervaring hebben met UI/UX.
+
+In de artikel zegt Geoff Graham dat een goede frontender punten tussen gebruikservaringen en bedrijfsdoelen moet kunnen verbinden. Daar sluit ik me bij aan omdat communicatie altijd plaats vindt bij het frontenden. Als je goed kan communiceren kom je al een eind verder. Verder zegt Andy Bell in de artikel dat een frontender flexibel, leergierig en enthousiast moet zijn. Ook vind ik dat een hele goede punt want als je leergierig bent leer je de nieuwste technieken leren en blijf je niet altijd oude technieken gebruiken en dan ontwikkel je niet.
 
 <hr/>
 <br/><br/>
