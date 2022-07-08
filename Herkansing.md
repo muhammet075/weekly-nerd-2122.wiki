@@ -12,6 +12,7 @@ Als een frontender aan de onderstaande punten voldoet, is het naar mijn mening e
 
 In de artikel zegt Geoff Graham dat een goede frontender punten tussen gebruikservaringen en bedrijfsdoelen moet kunnen verbinden. Daar sluit ik me bij aan omdat communicatie altijd plaats vindt bij het frontenden. Als je goed kan communiceren kom je al een eind verder. Verder zegt Andy Bell in de artikel dat een frontender flexibel, leergierig en enthousiast moet zijn. Ook vind ik dat een hele goede punt want als je leergierig bent leer je de nieuwste technieken leren en blijf je niet altijd oude technieken gebruiken en dan ontwikkel je niet.
 
+Ik zie mij zelf ook wel als een goede frontender. Ik ben leer en nieuwsgierig, ook heb ik ervaring met UI/UX. Ik heb ook een brede kennis met HTML, CSS, JS, Git, Node, Express, React, WordPress enz. Ook kan ik goed communiceren en ik heb zelf een bijbaantje als frontender. 
 <hr/>
 <br/><br/>
 
