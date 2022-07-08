@@ -23,6 +23,11 @@ Ik zie mij zelf ook wel als een goede frontender. Ik ben leer en nieuwsgierig, o
 Je hebt geleerd hoe je toegankelijke websites kan maken. Een belangrijk uitgangspunt voor een digital designer is er voor zorgen dat een website door iedereen te gebruiken is. Toch zijn veel ontwikkelbedrijven zelf niet 'inclusive'. Ook de tech-industrie bestaat voor een groot deel uit dezelfde type personen en testen vervolgens hun websites bij weer dezelfde types, met stereotypering, vooroordelen en biased uitkomsten tot gevolg. Herken je dit als probleem? Moet dit veranderen? In wat voor team zie jij jezelf graag werken? Lees het artikel [On racism and sexism in branding, user interface, and tech](https://uxdesign.cc/on-racism-and-sexism-in-branding-user-interface-and-tech-337f5ceb7ed5) en het project [Working towards a more inclusive design scene in The Netherlands](https://inclusief.design/) en gebruik dit voor het beantwoorden van de vraag.
 
 ## Antwoord:
+Veel processen zijn vaak het zelfde. Er wordt standaard getest en dan wordt er een prototype gemaakt. 
+
+
+
+
 
 <hr/>
 <br/><br/>
