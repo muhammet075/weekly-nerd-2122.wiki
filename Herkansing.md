@@ -35,6 +35,9 @@ Je bent nu 3 maanden 24/7 code aan het klopppppen. Hopelijk heb je super veel ge
 In de verschillende vakken die je hebt gevolgd zijn technieken en werkwijzen aan bod gekomen die een "echte" frontender ook doet: prototypen, experimenteren, ingewikkelde code, simpele code, onderzoeken, testen, lezen, documenteren, en heel veel HTML, CSS en JS, op de client en op de server. Welke onderwerpen hebben de meeste indruk op je gemaakt? Een gastspreker of een test? Een inzicht tijdens een Discord-sessie met een van de student-assistenten? Schrijf per vak wat je hebt geleerd en wat je meeneemt als frontender.
 
 ## Antwoord:
+
+Tijdens de minor heb ik veel geleerd. Hieronder ga ik per vak vertellen wat ik geleerd en gedaan heb. Onderwerpen wat de meeste indruk op mij gemaakt hebben waren het testen voor het vak HCD, Node Express server opzetten etc. Op de Discord kanaal heb ik niet echt gepraat, omdat ik mijn problemen waar ik mee vast liep tijdens de vak uren had opgelost, soms samen met een student-assist.
+
 ### WAFS
 In dit vak heb ik veel gespeeld en geleerd over de front-end technologieën. Ik heb bijvoorbeeld geleerd hoe ik een API kan fetchen en de data kan displayen. Verder heb ik geëxperimenteerd met verschillende JS technieken, zoals timeouts, classlists toggelen, modules aanmaken, hash routie etc.
 <br/><br/>
@@ -44,7 +47,7 @@ In dit vak heb ik veel gespeeld, geanimeerd en geëxperimenteerd met CSS. Ik heb
 <br/><br/>
 
 ### PwA
-In dit vak heb ik veel back-end geleerd. Ik heb een Node Express server opgezet. Ik heb mijn WAFS project omgezet in een Node Express server. Ik heb geleerd om een service worker te maken, om paginas te cachen, manifest aanmaken, performances te verbeteren etc. Het belangrijkste wat ik geleerd heb is de service worker om paginas te cachen en lijst met optimalisaties om de performances van de app te verbeteren. Want dat wist ik allemaal niet voordat ik met deze minor begon. Ik heb bijvoorbeeld de index pagina en de css file gecacht, client side JavaScript/CSS/HTML geminified, "defer" toegevoeged op minder belangijke script bestanden en externe JS bestanden, compression gebruikt etc. Ik vond dit 1 van de meest leerzame vakken.
+In dit vak heb ik veel back-end geleerd. Ik heb een Node Express server opgezet. Ik heb mijn WAFS project omgezet in een Node Express server. Ik heb geleerd om een service worker te maken, om paginas te cachen, manifest aanmaken, performances te verbeteren etc. Het belangrijkste wat ik geleerd heb is de service worker om paginas te cachen en lijst met optimalisaties om de performances van de app te verbeteren. Want dat wist ik allemaal niet voordat ik met deze minor begon. Ik heb bijvoorbeeld de index pagina en de css file gecacht, client side JavaScript/CSS/HTML geminified, "defer" toegevoegd op minder belangrijke script bestanden en externe JS bestanden, compression gebruikt etc. Ik vond dit 1 van de meest leerzame vakken.
 <br/><br/>
 
 ### Browser Technologies
