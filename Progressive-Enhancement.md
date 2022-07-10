@@ -41,6 +41,7 @@ Leuk voorbeeld, de meest linker taart bestaat alleen uit HTML, dus alleen de inh
 
 <hr>
 ## Bronnen
+
 * Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
 
 * Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
