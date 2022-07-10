@@ -1,6 +1,6 @@
 ## Progressive Enhancement
 
-Progressive enhancement of ook wel het krachtige methodologie of het ontwerpfilosofie is een methode waarbij developers de beste websites mee willen bouwen. Dus bij Progressive enhancement focussen de developers zich op met het bouwen van websites met een basis versie. Bij een web pagina wordt eerst de nadruk op de content gelegd. Daarna op de style, interacties, enz. Door Progressive Enhancement te gebruiken kan je dus de beste websites mee bouwen. Je werkt stapsgewijs waardoor alles overzichtelijk blijft, dus eerst HTML dan CSS daarna JavaScript.
+Progressive enhancement of ook wel het krachtige methodologie of het ontwerpfilosofie is een methode waarbij developers de beste websites mee willen bouwen. Dus bij Progressive enhancement focussen de developers zich op met het bouwen van websites met een basis versie. Bij een web pagina wordt eerst de nadruk op de content gelegd. Daarna op de style, interacties, enz. Door Progressive Enhancement te gebruiken kan je dus de beste websites mee bouwen. Je werkt stapsgewijs waardoor alles overzichtelijk blijft, dus eerst HTML dan CSS daarna JavaScript. Tijdens de minor hebben we bij het vak Browser Technologies hier veel aandacht aan besteedt.
 
 Bij Progressive enhancement wordt bij een website eerst de basis versie gemaakt, dus eerst de focus op HTML. Daarna op CSS en JavaScript. De basisversie moet volledig ontwikkeld zijn om te kunnen werken op verouderde browsers, mensen met functiebeperkingen, verschillende schermresoluties etc. 
 
