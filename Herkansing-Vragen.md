@@ -23,7 +23,11 @@ Ik zie mij zelf ook wel als een goede frontender. Ik ben leer en nieuwsgierig, o
 Je hebt geleerd hoe je toegankelijke websites kan maken. Een belangrijk uitgangspunt voor een digital designer is er voor zorgen dat een website door iedereen te gebruiken is. Toch zijn veel ontwikkelbedrijven zelf niet 'inclusive'. Ook de tech-industrie bestaat voor een groot deel uit dezelfde type personen en testen vervolgens hun websites bij weer dezelfde types, met stereotypering, vooroordelen en biased uitkomsten tot gevolg. Herken je dit als probleem? Moet dit veranderen? In wat voor team zie jij jezelf graag werken? Lees het artikel [On racism and sexism in branding, user interface, and tech](https://uxdesign.cc/on-racism-and-sexism-in-branding-user-interface-and-tech-337f5ceb7ed5) en het project [Working towards a more inclusive design scene in The Netherlands](https://inclusief.design/) en gebruik dit voor het beantwoorden van de vraag.
 
 ## Antwoord:
-Veel processen zijn vaak het zelfde. Er wordt standaard getest en dan wordt er een prototype gemaakt. 
+Ik zelf denk dat veel processen zijn vaak het zelfde. Er wordt standaard besproken met de opdrachtgever, de opdrachtgever vertelt wat hij/zij wil en er wordt een prototype ontwikkeld door de developers en designers. Vaak hebben de opdrachtgevers geen kennis met UI/UX of andere IT technieken vinden ze vaak snel alles goed wat de ontwikkelaars en designers voorstellen. Dat kan verkeerd zijn denk ik. Stel de ontwikkelaars en designers hebben snel en niet serieus iets ontworpen om tijd en geld te bespraken kan het eindproduct niet aansluiten bij de gebruikers die het toch gaan gebruiken. Bijvoorbeeld, in het artikel wordt er gezegd dat ras, etniciteit, seksualiteit en geslacht complexe onderwerpen zijn geworden. Jarenlang heeft de wereld geprobeerd bepaalde stereotypen te omzeilen. Net als de technologie zijn er onderdelen waar mensen onbewuste vooroordelen hebben en sommige onderdelen omzeilen. Hierdoor kan het eindproduct afwijken voor de doelgroep. Hier door krijg je dus dezelfde types, met stereotypering, vooroordelen en biased uitkomsten tot gevolg.
+
+Ik zie me zelf dus totaal niet in zo'n team werken, ik zou graag in een team willen werken waarbij er echt aandacht aan inclusiviteit aan wordt besteed, bijvoorbeeld bij het project [Working towards a more inclusive design scene in The Netherlands](https://inclusief.design/). Ik wil echt iets opleveren waar de doelgroep ook echt wat aan heeft, en dat het bij de doelgroep past. 
+
+<br/><br/>
 
 
 
