@@ -1,6 +1,6 @@
 # Wat is Version Control?
 
-Als er een app ontwikkeld wordt, werken verschillende developers samen met allerlei verschillende bestanden en in andere mappen. Het is dus lastig om met alle developers in 1 document samen te werken, dat gaat dus niet. Hierdoor is er versiebeheer ontstaan. De belangrijkste versiebeheersysteem is Git.
+Als er een app ontwikkeld wordt, werken verschillende developers samen met allerlei verschillende bestanden en in andere mappen. Bijvoorbeeld met team opdrachten, bijvoorbeeld voor het 2e teamopdracht bij de minor. Het is dus lastig om met alle developers in 1 document samen te werken, dat gaat dus niet. Hierdoor is er versiebeheer ontstaan. De belangrijkste versiebeheersysteem is Git.
 
 Met versiebeheer wordt de laatste versie van de app gedeeld met alle gebruikers en developers. De developers kunnen dan aan de hand van de laatste versie zelf nog veranderingen brengen aan de app. Git is de versiebeheersysteem die hier op Github wordt gebruikt. 
 
@@ -10,9 +10,9 @@ Bestanden op Git kunnen commited/toegewijd, modified/veranderd en staged (voorbe
 
 <img src="https://miro.medium.com/max/3200/1*2QHqhirz3VbOCjfEwFbVXA.png" alt="Git" width="500px"/>
 
-# Mijn feature
+# Voorbeeld
 
-Tijdens het maken van mijn Feature gebruike ik Visual Studio Code 2 als text editor. In die text editor zit al een ingebouwde version control voor Github. In plaats van met command line acties kan je met Visual Studio Code 2 de commandos in de text editor zelf uitvoeren.
+Tijdens het maken van een app voor 1 van de vakken bij de minor, gebruike ik Visual Studio Code 2 als text editor. In die text editor zit al een ingebouwde version control voor Github. In plaats van met command line acties kan je met Visual Studio Code 2 de commandos in de text editor zelf uitvoeren.
 
 <img src="https://i.ibb.co/g3dQ3pj/Schermafbeelding-2021-05-19-om-03-56-17.png" alt="Visual Studio code" width="300px">
 
