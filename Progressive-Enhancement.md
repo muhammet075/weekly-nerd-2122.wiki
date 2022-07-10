@@ -41,9 +41,9 @@ Leuk voorbeeld, de meest linker taart bestaat alleen uit HTML, dus alleen de inh
 
 <hr>
 ## Bronnen
-* Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
-* Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
-* freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
-* Smith, B. U. (z.d.). Progressive Enhancement Pistachio sponge cake [Illustratie]. Dribbble. https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake
-* Progressive Enhancement: Past, Present, and Future. (2014, 17 november). [Illustratie]. Treehouse. https://blog.teamtreehouse.com/progressive-enhancement-past-present-future
+*Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
+*Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+*freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+*Smith, B. U. (z.d.). Progressive Enhancement Pistachio sponge cake [Illustratie]. Dribbble. https://dribbble.com/shots/3684996-Progressive-Enhancement-Pistachio-sponge-cake
+*Progressive Enhancement: Past, Present, and Future. (2014, 17 november). [Illustratie]. Treehouse. https://blog.teamtreehouse.com/progressive-enhancement-past-present-future
 
