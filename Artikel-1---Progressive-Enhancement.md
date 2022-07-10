@@ -40,6 +40,7 @@ Afbeelding om de fases hierboven te verduidelijken.<br/>
 Leuk voorbeeld, de meest linker taart bestaat alleen uit HTML, dus alleen de inhoud van de taart is gemaakt dus alleen de cake, geen slagroom. De middelste taart heeft een laag slagroom, de uiterlijk is versierd dus er is CSS toegevoegd. De meest rechter taart heeft brandende kaarsjes, dus er is een soort van interactie, de kaarsjes moeten uitgeblazen worden dus er is zegmaar JavaScript toegevoegd. Dit proces wordt dus ook gebruikt om de beste websites mee te bouwen en dat is dus Progressive Enhancement.
 
 <hr>
+
 ## Bronnen
 
 * Online Marketing Agency. (2020, 1 september). Wat is Progressive enhancement? https://onlinemarketingagency.nl/marketingtermen/progressive-enhancement/
