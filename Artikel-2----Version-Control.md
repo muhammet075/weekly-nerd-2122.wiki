@@ -16,9 +16,9 @@ Tijdens het maken van een app voor 1 van de vakken bij de minor, gebruike ik Vis
 
 <img src="https://i.ibb.co/g3dQ3pj/Schermafbeelding-2021-05-19-om-03-56-17.png" alt="Visual Studio code" width="300px">
 
-Eerst pullde ik mijn repository naar Visual Studio Code. Ik haal dus de laatste versie van mijn repository op. Na dat ik aan mijn deature gewerkt heb, en ik het wilde pushen maakte ik eerst een commit aan. In de commit vertel je kort wat je hebt aangepast. Vervolgens pushte ik het naar Github.
+Eerst pullde ik mijn repository naar Visual Studio Code. Ik haal dus de laatste versie van mijn repository op. Na dat ik aan mijn app verder had ontwikkeld, en ik het wilde pushen maakte ik eerst een commit aan. In de commit vertel je kort wat je hebt aangepast. Vervolgens pushte ik het naar Github.
 
-Ik pusthe regelmatig naar Github, ongeveer na 1 a 2 uurtjes werk. Dit deed ik om zo veel mogelijk de laatste versie van mijn feature op Github te zetten, stel ik werk verder en de app werkt niet meer dan kan ik de meest recente versie van mijn feature via Github terug pullen.
+Ik pusthe regelmatig naar Github, ongeveer na 1 a 2 uurtjes werk. Dit deed ik om zo veel mogelijk de laatste versie van mijn app op Github te zetten, stel ik werk verder en de app werkt niet meer dan kan ik de meest recente versie van mijn app via Github terug pullen.
 
 
 ## Command lines
